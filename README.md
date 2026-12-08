@@ -12,8 +12,7 @@ A classic Snake game built with **HTML, CSS and vanilla JavaScript** (no framewo
 - Pause / resume, game over screen, CSS animations, responsive layout
 
 ## Live demo
-👉 https://YOUR_USERNAME.github.io/nom_prenom_snake/
-
+👉https://silisin.github.io/youssef_yassine_snake/
 ## Project structure
 ```
 index.html   -> page structure
